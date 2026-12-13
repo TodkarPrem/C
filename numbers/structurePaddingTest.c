@@ -17,7 +17,7 @@ struct three {
 	char ch2;
 	int num1;
 	float num2;
-	char ch3
+	char ch3;
 };
 
 struct four {
